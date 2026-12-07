@@ -1,0 +1,25 @@
+{
+    "name": "flyrank-be03-auth-login-protect",
+    "version": "1.0.0",
+    "description": "FlyRank BE-03 Authentication API",
+    "main": "src/server.js",
+    "scripts": {
+        "start": "node src/server.js",
+        "dev": "nodemon src/server.js",
+        "test": "echo \"No tests configured yet\""
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "dependencies": {
+        "@supabase/supabase-js": "^2.120.0",
+        "dotenv": "^18.0.10",
+        "express": "^5.3.0",
+        "firebase-admin": "^14.5.1",
+        "swagger-ui-express": "^5.0.1"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.14"
+    }
+}
